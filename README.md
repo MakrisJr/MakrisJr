@@ -2,6 +2,8 @@
 
 I'm a **PhD student in Biomedical AI**. I love exploring new technologies and building solutions in the fields of AI and healthcare.
 
+I also love creating programs that improve my day-to-day linux desktop experience. 
+
 ## 💻 Skills
 **Programming Languages**:  
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
